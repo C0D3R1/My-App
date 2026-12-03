@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/image_view_c"
+        android:layout_width="204dp"
+        android:layout_height="317dp"
+        android:src="@drawable/crunch" />
+
+
+    <TextView
+        android:id="@+id/image_view_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/image_view_c"
+        android:layout_alignParentTop="true"
+        android:layout_margin="16dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="32dp"
+        android:layout_toEndOf="@id/image_view_c"
+        android:layout_toRightOf="@id/image_view_c"
+        android:gravity="center"
+        android:text="Crunch"
+        android:textColor="@android:color/black"
+        android:textSize="30sp" />
+
+</RelativeLayout>
